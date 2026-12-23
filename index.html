@@ -1,0 +1,678 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arun Eshwar S — Software Engineering &amp; Data Portfolio</title>
+  <meta name="description" content="Portfolio of Arun Eshwar S — Int. MTech Software Engineering student at VIT Vellore (CGPA 9.04) specializing in data engineering, AI systems, business intelligence, and full-stack development.">
+  <link rel="preload" as="image" href="frames/ezgif-frame-001.jpg" fetchpriority="high">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="topbar" id="topbar">
+    <a class="brand" href="#hero" aria-label="Arun Eshwar S Home">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-code">AE // 01</span>
+    </a>
+
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+  </header>
+
+  <!-- Scroll-Driven Portrait Hero -->
+  <section class="hero-track" id="hero" aria-label="Hero showcase">
+    <div class="hero-stage">
+      <canvas id="sequence" role="img" aria-label="Scroll-driven portrait of Arun Eshwar S turning toward the camera"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <!-- Phase 1: Opening Editorial Composition (side wordmark, clear face) -->
+      <div class="hero-ui hero-phase-1" id="hero-phase-1">
+        <div class="hero-meta-row">
+          <span class="mono-label">INT. MTECH &middot; SOFTWARE ENGINEERING</span>
+          <span class="mono-label">VIT VELLORE <span class="sep">//</span> CGPA 9.04</span>
+        </div>
+
+        <aside class="hero-side-wordmark" aria-label="Portfolio">
+          <h1 class="hero-wordmark">
+            <span class="word-line">PORT</span>
+            <span class="word-line">FOLIO</span>
+          </h1>
+          <span class="hero-side-rule" aria-hidden="true"></span>
+          <span class="hero-side-sub mono-label">SELECTED DOSSIER &middot; 2026</span>
+        </aside>
+
+        <div class="hero-bottom-grid">
+          <div class="hero-lead-col">
+            <p class="hero-tagline">
+              ARUN ESHWAR S &mdash; ENGINEERING DATA PIPELINES, AI SYSTEMS &amp; CLEAN SOFTWARE.
+            </p>
+            <div class="hero-actions">
+              <span class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Open to Opportunities</span>
+              </span>
+              <a class="pill-btn pill-btn-solid" href="#projects">
+                <span>View Work</span>
+                <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10"/></svg>
+              </a>
+              <a class="pill-btn pill-btn-ghost" href="#contact">Contact</a>
+            </div>
+          </div>
+
+          <div class="hero-right-col">
+            <div class="hero-location">
+              <div>
+                <span class="mono-label">BASED IN INDIA</span>
+                <span class="hero-submeta">Vellore &middot; Chennai</span>
+              </div>
+              <svg class="globe-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9.5"/>
+                <ellipse cx="12" cy="12" rx="4.2" ry="9.5"/>
+                <path d="M2.8 9.2h18.4M2.8 14.8h18.4"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Phase 2: Clean Lower-Third Name Signature (face fully unobstructed) -->
+      <div class="hero-ui hero-phase-2" id="hero-phase-2" aria-hidden="true">
+        <div class="phase2-lockup">
+          <span class="phase2-kicker mono-label">SOFTWARE ENGINEER <span class="accent-slash">//</span> VIT VELLORE</span>
+          <div class="phase2-mask">
+            <div class="phase2-name" id="phase2-name">ARUN ESHWAR S</div>
+          </div>
+          <span class="phase2-rule" id="phase2-rule" aria-hidden="true"></span>
+          <p class="phase2-roles">DATA ENGINEERING &middot; BUSINESS INTELLIGENCE &middot; AI &amp; SOFTWARE</p>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Cue -->
+      <div class="scroll-cue" id="scroll-cue" aria-hidden="true">
+        <span class="mono-label">Scroll</span>
+        <span class="scroll-line"></span>
+      </div>
+
+      <!-- Bottom seamless dissolve into content -->
+      <div class="hero-floor-fade" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- Main Editorial Content -->
+  <main id="main-content" class="dossier">
+    <!-- Snapshot Metrics Strip -->
+    <section class="stats-strip" aria-label="Profile highlights">
+      <div class="container stats-grid">
+        <div class="stat-cell scroll-reveal">
+          <span class="stat-index mono-label">01 // ACADEMIC</span>
+          <strong class="stat-value">9.04</strong>
+          <span class="stat-caption">CGPA &middot; VIT Vellore</span>
+        </div>
+        <div class="stat-cell scroll-reveal">
+          <span class="stat-index mono-label">02 // BUILDS</span>
+          <strong class="stat-value">09</strong>
+          <span class="stat-caption">Technical Projects</span>
+        </div>
+        <div class="stat-cell scroll-reveal">
+          <span class="stat-index mono-label">03 // EXPERIENCE</span>
+          <strong class="stat-value">02</strong>
+          <span class="stat-caption">Industry Internships</span>
+        </div>
+        <div class="stat-cell scroll-reveal">
+          <span class="stat-index mono-label">04 // RESEARCH</span>
+          <strong class="stat-value">01</strong>
+          <span class="stat-caption">Healthcare ML Patent</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Projects -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-eyebrow mono-label"><span class="diamond" aria-hidden="true"></span> 01 / Selected Work</span>
+            <div class="heading-mask">
+              <h2 id="projects-heading" class="section-title scroll-heading">TECHNICAL PROJECTS</h2>
+            </div>
+            <span class="heading-rule" aria-hidden="true"></span>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-pill is-active" type="button" data-filter="all">All (09)</button>
+            <button class="filter-pill" type="button" data-filter="ai">AI &amp; Research</button>
+            <button class="filter-pill" type="button" data-filter="data">Data &amp; BI</button>
+            <button class="filter-pill" type="button" data-filter="systems">Systems &amp; Cloud</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" data-active-filter="all">
+          <article class="project-card project-featured scroll-reveal" data-category="ai">
+            <span class="corner-tick tl" aria-hidden="true"></span>
+            <span class="corner-tick br" aria-hidden="true"></span>
+            <div class="project-top">
+              <span class="project-index mono-label">01 // FEATURED</span>
+              <span class="badge-patent">Patent</span>
+            </div>
+            <h3 class="project-title">System and Method for Bias-Aware and Fairness-Optimized Learning on Healthcare-Related Datasets</h3>
+            <p class="project-desc">Designed for identifying rare medical events with fairness-aware optimization and bias mitigation across clinical and healthcare datasets.</p>
+            <div class="project-tags">
+              <span>Machine Learning</span>
+              <span>Healthcare AI</span>
+              <span>Fairness Optimization</span>
+              <span>Rare Event Detection</span>
+            </div>
+          </article>
+
+          <article class="project-card scroll-reveal" data-category="ai">
+            <span class="corner-tick tl" aria-hidden="true"></span>
+            <span class="corner-tick br" aria-hidden="true"></span>
+            <div class="project-top">
+              <span class="project-index mono-label">02</span>
+              <span class="project-cat mono-label">AI / Web</span>
+            </div>
+            <h3 class="project-title">InsightPilot AI</h3>
+            <p class="project-desc">Multi-agent analytics web application enabling automated reasoning and structured insights across datasets.</p>
+            <div class="project-tags">
+              <span>Multi-Agent AI</span>
+              <span>Analytics</span>
+              <span>Web App</span>
+            </div>
+          </article>
+
+          <article class="project-card scroll-reveal" data-category="data">
+            <span class="corner-tick tl" aria-hidden="true"></span>
+            <span class="corner-tick br" aria-hidden="true"></span>
+            <div class="project-top">
+              <span class="project-index mono-label">03</span>
+              <span class="project-cat mono-label">Data Engineering</span>
+            </div>
+            <h3 class="project-title">E-Commerce Sales Analytics Pipeline</h3>
+            <p class="project-desc">End-to-end medallion pipeline and dimensional data model implemented in Databricks with structured sales analytics.</p>
+            <div class="project-tags">
+              <span>Databricks</span>
+              <span>PySpark</span>
+              <span>Dimensional Model</span>
+            </div>
+          </article>
+
+          <article class="project-card scroll-reveal" data-category="data">
+            <span class="corner-tick tl" aria-hidden="true"></span>
+            <span class="corner-tick br" aria-hidden="true"></span>
+            <div class="project-top">
+              <span class="project-index mono-label">04</span>
+              <span class="project-cat mono-label">BI / Analytics</span>
+            </div>
+            <h3 class="project-title">FIFA 2026 Player Performance Dashboard</h3>
+            <p class="project-desc">Interactive business intelligence dashboard built in Power BI featuring player metrics, modelling, and dynamic visuals.</p>
+            <div class="project-tags">
+              <span>Power BI</span>
+              <span>DAX</span>
+              <span>Data Visualization</span>
+            </div>
+          </article>
+
+          <article class="project-card scroll-reveal" data-category="ai">
+            <span class="corner-tick tl" aria-hidden="true"></span>
+            <span class="corner-tick br" aria-hidden="true"></span>
+            <div class="project-top">
+              <span class="project-index mono-label">05</span>
+              <span class="project-cat mono-label">AI / Automation</span>
+            </div>
+            <h3 class="project-title">AI Journal Format Automation System</h3>
+            <p class="project-desc">AI-based automation workflow for structuring and formatting academic and technical journal manuscripts consistently.</p>
+            <div class="project-tags">
+              <span>AI</span>
+              <span>Automation</span>
+              <span>Document Processing</span>
+            </div>
+          </article>
+
+          <article class="project-card scroll-reveal" data-category="systems">
+            <span class="corner-tick tl" aria-hidden="true"></span>
+            <span class="corner-tick br" aria-hidden="true"></span>
+            <div class="project-top">
+              <span class="project-index mono-label">06</span>
+              <span class="project-cat mono-label">Low-Code</span>
+            </div>
+            <h3 class="project-title">Task Manager Application</h3>
+            <p class="project-desc">Workflow and task-tracking application built with Microsoft Power Apps seamlessly integrated with a SharePoint list backend.</p>
+            <div class="project-tags">
+              <span>Power Apps</span>
+              <span>SharePoint</span>
+              <span>Low-Code</span>
+            </div>
+          </article>
+
+          <article class="project-card scroll-reveal" data-category="systems">
+            <span class="corner-tick tl" aria-hidden="true"></span>
+            <span class="corner-tick br" aria-hidden="true"></span>
+            <div class="project-top">
+              <span class="project-index mono-label">07</span>
+              <span class="project-cat mono-label">Embedded</span>
+            </div>
+            <h3 class="project-title">Car Anti-Theft Security System</h3>
+            <p class="project-desc">Dual-factor vehicle protection system combining biometric fingerprint authentication and passcode verification.</p>
+            <div class="project-tags">
+              <span>Embedded C</span>
+              <span>Biometrics</span>
+              <span>Hardware</span>
+            </div>
+          </article>
+
+          <article class="project-card scroll-reveal" data-category="systems">
+            <span class="corner-tick tl" aria-hidden="true"></span>
+            <span class="corner-tick br" aria-hidden="true"></span>
+            <div class="project-top">
+              <span class="project-index mono-label">08</span>
+              <span class="project-cat mono-label">Cloud</span>
+            </div>
+            <h3 class="project-title">AWS Project Implementation</h3>
+            <p class="project-desc">Hands-on cloud computing project deployed and configured using Amazon Web Services infrastructure.</p>
+            <div class="project-tags">
+              <span>AWS</span>
+              <span>Cloud Computing</span>
+            </div>
+          </article>
+
+          <article class="project-card scroll-reveal" data-category="ai">
+            <span class="corner-tick tl" aria-hidden="true"></span>
+            <span class="corner-tick br" aria-hidden="true"></span>
+            <div class="project-top">
+              <span class="project-index mono-label">09</span>
+              <span class="project-cat mono-label">Recommendation</span>
+            </div>
+            <h3 class="project-title">IMDB Movie Suggestion System</h3>
+            <p class="project-desc">Rating-driven movie recommendation engine that ranks and suggests films using IMDB rating metrics.</p>
+            <div class="project-tags">
+              <span>Python</span>
+              <span>IMDB Ratings</span>
+              <span>Filtering</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-eyebrow mono-label"><span class="diamond" aria-hidden="true"></span> 02 / Career</span>
+            <div class="heading-mask">
+              <h2 id="experience-heading" class="section-title scroll-heading">EXPERIENCE</h2>
+            </div>
+            <span class="heading-rule" aria-hidden="true"></span>
+          </div>
+          <span class="mono-label section-count">02 INTERNSHIPS</span>
+        </div>
+
+        <div class="exp-list">
+          <article class="exp-row scroll-reveal">
+            <div class="exp-left">
+              <span class="exp-num">01</span>
+              <div class="exp-meta">
+                <span class="mono-label exp-loc">CHENNAI, INDIA</span>
+                <span class="exp-type">Internship</span>
+              </div>
+            </div>
+
+            <div class="exp-body">
+              <div class="exp-head">
+                <h3 class="exp-company">Cloud Desk Technologies Pvt. Ltd.</h3>
+                <p class="exp-role">Data Engineering, Business Intelligence &amp; Low-Code Development</p>
+              </div>
+              <ul class="exp-bullets">
+                <li>Practiced data engineering, business intelligence, and low-code application development.</li>
+                <li>Built Bronze, Silver, and Gold data pipelines in Databricks using SQL and PySpark.</li>
+                <li>Performed data cleaning, validation, deduplication, and error handling on sales data.</li>
+                <li>Implemented overwrite, append, and MERGE load strategies and created multi-task jobs.</li>
+                <li>Created dimensional models with fact and dimension tables, including SCD Type 1 and Type 2.</li>
+                <li>Extracted data from CSV files, APIs, and PostgreSQL using JDBC connections.</li>
+                <li>Developed Power BI dashboards with data modelling, DAX measures, slicers, and visuals.</li>
+                <li>Built a Task Manager application in Power Apps connected to a SharePoint list.</li>
+              </ul>
+              <div class="project-tags">
+                <span>Databricks</span>
+                <span>PySpark</span>
+                <span>Delta Lake</span>
+                <span>SQL</span>
+                <span>SCD 1 &amp; 2</span>
+                <span>JDBC</span>
+                <span>Power BI</span>
+                <span>DAX</span>
+                <span>Power Apps</span>
+                <span>SharePoint</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="exp-row scroll-reveal">
+            <div class="exp-left">
+              <span class="exp-num">02</span>
+              <div class="exp-meta">
+                <span class="mono-label exp-loc">MUSCAT, OMAN</span>
+                <span class="exp-type">Internship</span>
+              </div>
+            </div>
+
+            <div class="exp-body">
+              <div class="exp-head">
+                <h3 class="exp-company">Innovateq</h3>
+                <p class="exp-role">Software Debugging, Design &amp; Marketing</p>
+              </div>
+              <ul class="exp-bullets">
+                <li>Software error debugging and issue resolution across application workflows.</li>
+                <li>Contributed as a Design and Marketing team member supporting visual and outreach initiatives.</li>
+              </ul>
+              <div class="project-tags">
+                <span>Debugging</span>
+                <span>Design</span>
+                <span>Marketing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Technical Arsenal -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-eyebrow mono-label"><span class="diamond" aria-hidden="true"></span> 03 / Capabilities</span>
+            <div class="heading-mask">
+              <h2 id="skills-heading" class="section-title scroll-heading">SKILLS &amp; STACK</h2>
+            </div>
+            <span class="heading-rule" aria-hidden="true"></span>
+          </div>
+          <span class="mono-label section-count">08 DOMAINS</span>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card scroll-reveal">
+            <span class="mono-label skill-index">01 // LANGUAGES</span>
+            <h3 class="skill-title">Programming</h3>
+            <ul class="chip-list">
+              <li>Python</li>
+              <li>Java</li>
+              <li>C</li>
+              <li>C++</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="skill-card scroll-reveal">
+            <span class="mono-label skill-index">02 // LAKEHOUSE</span>
+            <h3 class="skill-title">Data Engineering</h3>
+            <ul class="chip-list">
+              <li>Databricks</li>
+              <li>PySpark</li>
+              <li>ETL / ELT</li>
+              <li>Delta Lake</li>
+              <li>Bronze-Silver-Gold</li>
+            </ul>
+          </div>
+
+          <div class="skill-card scroll-reveal">
+            <span class="mono-label skill-index">03 // ANALYTICS</span>
+            <h3 class="skill-title">Business Intelligence</h3>
+            <ul class="chip-list">
+              <li>Power BI</li>
+              <li>Power Query</li>
+              <li>DAX</li>
+              <li>Data Modelling</li>
+              <li>Dashboards</li>
+            </ul>
+          </div>
+
+          <div class="skill-card scroll-reveal">
+            <span class="mono-label skill-index">04 // DEVOPS</span>
+            <h3 class="skill-title">Pipelines &amp; Automation</h3>
+            <ul class="chip-list">
+              <li>Jenkins</li>
+              <li>Maven</li>
+              <li>Docker</li>
+              <li>Kubernetes</li>
+            </ul>
+          </div>
+
+          <div class="skill-card scroll-reveal">
+            <span class="mono-label skill-index">05 // STORAGE</span>
+            <h3 class="skill-title">Databases &amp; Integration</h3>
+            <ul class="chip-list">
+              <li>SQL</li>
+              <li>MySQL</li>
+              <li>PostgreSQL</li>
+              <li>Oracle SQL</li>
+              <li>JDBC</li>
+              <li>APIs</li>
+              <li>CSV / JSON</li>
+            </ul>
+          </div>
+
+          <div class="skill-card scroll-reveal">
+            <span class="mono-label skill-index">06 // INTERFACES</span>
+            <h3 class="skill-title">Frontend &amp; Low-Code</h3>
+            <ul class="chip-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Power Apps</li>
+              <li>SharePoint Lists</li>
+            </ul>
+          </div>
+
+          <div class="skill-card scroll-reveal">
+            <span class="mono-label skill-index">07 // SYSTEMS</span>
+            <h3 class="skill-title">Hardware Programming</h3>
+            <ul class="chip-list">
+              <li>Embedded C</li>
+            </ul>
+          </div>
+
+          <div class="skill-card scroll-reveal">
+            <span class="mono-label skill-index">08 // WORKFLOW</span>
+            <h3 class="skill-title">Tools &amp; Platforms</h3>
+            <ul class="chip-list">
+              <li>GitHub</li>
+              <li>Terminal</li>
+              <li>VS Code</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="coursework-panel scroll-reveal">
+          <div class="coursework-head">
+            <span class="mono-label"><span class="diamond" aria-hidden="true"></span> CORE COURSEWORK</span>
+            <span class="mono-label course-count">18 SUBJECTS</span>
+          </div>
+          <ul class="coursework-list">
+            <li>OOPS</li>
+            <li>DBMS</li>
+            <li>Operating Systems (OS)</li>
+            <li>Computer Networks (CN)</li>
+            <li>Data Structures &amp; Algorithms (DSA)</li>
+            <li>Web Development</li>
+            <li>Cloud Computing</li>
+            <li>Data Mining (DM)</li>
+            <li>Software Engineering Principles</li>
+            <li>Network Information Security (NIS)</li>
+            <li>Artificial Intelligence (AI)</li>
+            <li>Theory of Computation (TOC)</li>
+            <li>Digital Logic &amp; Microprocessors (DLM)</li>
+            <li>Computer Architecture &amp; Organization (CAO)</li>
+            <li>Blockchain</li>
+            <li>Software Testing</li>
+            <li>Agile Development &amp; DevOps</li>
+            <li>Software Project &amp; Config Management</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section section-alt" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-eyebrow mono-label"><span class="diamond" aria-hidden="true"></span> 04 / Background</span>
+            <div class="heading-mask">
+              <h2 id="education-heading" class="section-title scroll-heading">EDUCATION</h2>
+            </div>
+            <span class="heading-rule" aria-hidden="true"></span>
+          </div>
+          <span class="mono-label section-count">ACADEMIC RECORD</span>
+        </div>
+
+        <div class="edu-list">
+          <article class="edu-row edu-primary scroll-reveal">
+            <span class="edu-year mono-label">4TH YEAR</span>
+            <div class="edu-info">
+              <h3 class="edu-school">Vellore Institute of Technology (Vellore)</h3>
+              <p class="edu-degree">Integrated MTech in Software Engineering</p>
+            </div>
+            <div class="edu-score">
+              <span class="mono-label">CGPA</span>
+              <strong>9.04</strong>
+            </div>
+          </article>
+
+          <article class="edu-row scroll-reveal">
+            <span class="edu-year mono-label">CBSE</span>
+            <div class="edu-info">
+              <h3 class="edu-school">Pushpalata Vidya Mandir</h3>
+              <p class="edu-degree">Class 12 &mdash; Senior Secondary</p>
+            </div>
+            <div class="edu-score edu-score-muted">
+              <span class="mono-label">BOARD</span>
+              <strong>12TH</strong>
+            </div>
+          </article>
+
+          <article class="edu-row scroll-reveal">
+            <span class="edu-year mono-label">CBSE</span>
+            <div class="edu-info">
+              <h3 class="edu-school">Indian School Sohar</h3>
+              <p class="edu-degree">Class 10 &mdash; Secondary</p>
+            </div>
+            <div class="edu-score edu-score-muted">
+              <span class="mono-label">BOARD</span>
+              <strong>10TH</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leadership & Volunteering -->
+    <section class="section" id="leadership" aria-labelledby="leadership-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-eyebrow mono-label"><span class="diamond" aria-hidden="true"></span> 05 / Community</span>
+            <div class="heading-mask">
+              <h2 id="leadership-heading" class="section-title scroll-heading">LEADERSHIP</h2>
+            </div>
+            <span class="heading-rule" aria-hidden="true"></span>
+          </div>
+          <span class="mono-label section-count">VOLUNTEERING &amp; MEDIA</span>
+        </div>
+
+        <div class="lead-grid">
+          <article class="lead-card scroll-reveal">
+            <span class="lead-num mono-label">01 // MEDIA</span>
+            <h3 class="lead-role">Lead Editor &mdash; VITrendZ</h3>
+            <p class="lead-desc">Produced and edited multiple videos on the fly under tight deadlines and rapid submission cycles.</p>
+          </article>
+
+          <article class="lead-card scroll-reveal">
+            <span class="lead-num mono-label">02 // EVENTS</span>
+            <h3 class="lead-role">Men&rsquo;s Hostel Events Committee</h3>
+            <p class="lead-desc">Organized multiple major events for men&rsquo;s hostel staff including the Talent Show and Cyclaton.</p>
+          </article>
+
+          <article class="lead-card scroll-reveal">
+            <span class="lead-num mono-label">03 // OPERATIONS</span>
+            <h3 class="lead-role">Discipline Team &mdash; Riviera</h3>
+            <p class="lead-desc">Served as squad leader across all four days of VIT&rsquo;s flagship cultural fest, Riviera.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer / Contact -->
+  <footer class="footer" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-cta-col scroll-reveal">
+          <span class="section-eyebrow mono-label"><span class="diamond" aria-hidden="true"></span> 06 / Connect</span>
+          <div class="heading-mask">
+            <h2 id="contact-heading" class="footer-heading scroll-heading">LET&rsquo;S BUILD SOMETHING GREAT</h2>
+          </div>
+          <span class="heading-rule" aria-hidden="true"></span>
+          <p class="footer-note">Open to software engineering, data engineering, business intelligence, and AI internship or full-time opportunities.</p>
+          <div class="footer-actions">
+            <a class="pill-btn pill-btn-solid" href="mailto:arunair11096@gmail.com">
+              <span>Send an Email</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M12 4H6M12 4V10"/></svg>
+            </a>
+            <button class="pill-btn pill-btn-ghost" type="button" id="copy-email" data-email="arunair11096@gmail.com">
+              <span id="copy-label">Copy Email</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="footer-links-col scroll-reveal">
+          <a class="contact-item" href="mailto:arunair11096@gmail.com">
+            <span class="mono-label">EMAIL</span>
+            <strong>arunair11096@gmail.com</strong>
+          </a>
+          <a class="contact-item" href="tel:+916385657265">
+            <span class="mono-label">PHONE</span>
+            <strong>+91 6385657265</strong>
+          </a>
+          <a class="contact-item" href="https://www.linkedin.com/in/arun-eshwar-senthil-kumar-8b3b8728a/" target="_blank" rel="noopener noreferrer">
+            <span class="mono-label">LINKEDIN</span>
+            <strong>arun-eshwar-senthil-kumar ↗</strong>
+          </a>
+          <div class="contact-item contact-static">
+            <span class="mono-label">LOCATION</span>
+            <strong>Vellore / Chennai, India</strong>
+          </div>
+        </div>
+
+        <div class="footer-portrait-col scroll-reveal">
+          <div class="portrait-frame">
+            <img src="contact-portrait.jpg" alt="Portrait of Arun Eshwar S" loading="lazy" decoding="async">
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="mono-label">ARUN ESHWAR S <span class="sep">//</span> PORTFOLIO</span>
+        <a class="mono-label back-top" href="#hero">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
