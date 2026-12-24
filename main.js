@@ -238,17 +238,15 @@
     return new Promise((resolve, reject) => {
       const img = new Image();
       img.decoding = 'async';
+      img.onload = () => {
+        if (typeof img.decode === 'function') {
+          img.decode().then(() => resolve(img)).catch(() => resolve(img));
+        } else {
+          resolve(img);
+        }
+      };
+      img.onerror = (err) => reject(err || new Error(`Failed to load ${url}`));
       img.src = url;
-      const finish = () => resolve(img);
-      if (typeof img.decode === 'function') {
-        img.decode().then(finish).catch(() => {
-          img.onload = finish;
-          img.onerror = reject;
-        });
-      } else {
-        img.onload = finish;
-        img.onerror = reject;
-      }
     });
   }
 
@@ -270,22 +268,40 @@
     }
   }
 
-  async function preloadAll() {
-    await loadFrame(0).catch(() => {});
+  function buildProgressiveOrder(count) {
+    const seen = new Uint8Array(count);
+    const order = [];
+    const add = (i) => {
+      if (i >= 0 && i < count && !seen[i]) {
+        seen[i] = 1;
+        order.push(i);
+      }
+    };
+    add(0);
+    add(count - 1);
+    for (const step of [16, 8, 4, 2, 1]) {
+      for (let i = 0; i < count; i += step) add(i);
+    }
+    return order;
+  }
 
-    let nextIndex = 1;
+  async function preloadAll() {
+    const order = buildProgressiveOrder(FRAME_COUNT);
+    await loadFrame(order[0]).catch(() => {});
+
+    let cursor = 1;
     async function worker() {
-      while (nextIndex < FRAME_COUNT) {
-        const current = nextIndex++;
+      while (cursor < order.length) {
+        const index = order[cursor++];
         try {
-          await loadFrame(current);
+          await loadFrame(index);
         } catch {
           // Nearest loaded frame covers any failed fetch
         }
       }
     }
 
-    const workers = Array.from({ length: Math.min(PRELOAD_CONCURRENCY, FRAME_COUNT - 1) }, worker);
+    const workers = Array.from({ length: Math.min(PRELOAD_CONCURRENCY, order.length - 1) }, worker);
     await Promise.all(workers);
   }
 
